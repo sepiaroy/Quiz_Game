@@ -115,13 +115,7 @@ function shuffle(options) {
   return options;
 }
 
-function showQuestion() {
-  let currentQuestion = chooseQuestion(questions);
-  const {question, options, correctAnswer} = currentQuestion;
 
-  questionEl.textContent = question;
-  chooseOption(options, correctAnswer);
-}
 
 let n = 0;
 let score = //
