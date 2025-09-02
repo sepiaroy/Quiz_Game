@@ -124,7 +124,7 @@ function showQuestion() {
 }
 
 let n = 0;
-let score = 0;
+let score = //
 
 const questionEl = document.getElementById('question');
 const optionsEl = document.getElementById('options');
@@ -134,7 +134,7 @@ const nextButton = document.getElementById('next');
 let qmark = Array(questions.length).fill(0);
 nextQuestion();
 
-nextButton.addEventListener('click', () => {
+nextButton.addEventListener(, () => { //
   scoreEl.textContent = `Score: ${score}`;
   nextQuestion();
 });
